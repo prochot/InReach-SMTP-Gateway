@@ -1,0 +1,10 @@
+build/
+dist/
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+nssm-2.24-103-gdee49fc/
+*.spec
+config.json
+*.log
