@@ -1,0 +1,11 @@
+{
+  "inreach_user": "YOUR_USERNAME",
+  "inreach_password": "YOUR_PASSWORD",
+  "smtp_host": "0.0.0.0",
+  "smtp_port": 25,
+  "max_body_length": 160,
+  "max_workers": 4,
+  "log_format": "json",
+  "dry_run": false,
+  "log_file": "logs\\inreach-{date}.log"
+}
